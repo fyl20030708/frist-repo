@@ -1,0 +1,355 @@
+{
+    "train": [
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/NieMuYan-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/NieMuYan-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/NieMuYan-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/WangJianChao-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/WangJianChao-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/WangJianChao-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/LiJueXi-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/LiJueXi-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/LiJueXi-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/GaoJie-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/GaoJie-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/GaoJie-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/LvSiXian-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/LvSiXian-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/LvSiXian-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/WeiJiXin-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/WeiJiXin-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/WeiJiXin-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/LiuYuXing-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/LiuYuXing-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/LiuYuXing-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/LiZiXi-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/LiZiXi-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/LiZiXi-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/WangRuiYao-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/WangRuiYao-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/WangRuiYao-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/ShiMaoXuan-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/ShiMaoXuan-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/ShiMaoXuan-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/MaYiMing-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/MaYiMing-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/MaYiMing-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/ChuJiaQi-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/ChuJiaQi-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/ChuJiaQi-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/WangZiChen-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/WangZiChen-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/WangZiChen-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/ChaiRuiXi-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/ChaiRuiXi-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/ChaiRuiXi-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/SuTong-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/SuTong-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/SuTong-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/LinMuTian-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/LinMuTian-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/LinMuTian-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/LiHaoXuan-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/LiHaoXuan-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/LiHaoXuan-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/NiuMuXi-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/NiuMuXi-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/NiuMuXi-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/testdata/XueMuYang-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/testdata/XueMuYang-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/testdata/XueMuYang-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/testdata/ZhangYiChen-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/testdata/ZhangYiChen-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/testdata/ZhangYiChen-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/testdata/YangBoHan-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/testdata/YangBoHan-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/testdata/YangBoHan-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/testdata/ZhuGuangYu-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/testdata/ZhuGuangYu-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/testdata/ZhuGuangYu-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/testdata/XuJingHao-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/testdata/XuJingHao-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/testdata/XuJingHao-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/ZC_MDME/YangChenZe_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/ZC_MDME/YangChenZe_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/ZC_MDME/YangChenZe_MDME/hdbet_new_16001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/ZC_MDME/ZhangRuiZhiNv_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/ZC_MDME/ZhangRuiZhiNv_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/ZC_MDME/ZhangRuiZhiNv_MDME/hdbet_new_18001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        }
+    ],
+    "val": [
+        
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/WeiJinYi-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/WeiJinYi-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/WeiJinYi-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/WangZiHan-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/WangZiHan-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/WangZiHan-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/MaXiaoYin-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/MaXiaoYin-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/MaXiaoYin-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/LuJiaYan-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/LuJiaYan-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/LuJiaYan-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/ZC_MDME/WangJinYi_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/ZC_MDME/WangJinYi_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/ZC_MDME/WangJinYi_MDME/hdbet_new_18001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/WangMuYan-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/WangMuYan-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/WangMuYan-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/ChenJunYu-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/ChenJunYu-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/ChenJunYu-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/traindata/LiaoXiRan-MDME/hdbet_pdmap_same.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/traindata/LiaoXiRan-MDME/hdbet_T1map_same.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/traindata/LiaoXiRan-MDME/hdbet_T2map_same.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/ZC_MDME/ZhangYouHan_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/ZC_MDME/ZhangYouHan_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/ZC_MDME/ZhangYouHan_MDME/hdbet_new_18001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        }
+    ],
+    "test": [
+        {
+            "pdm": "/homes/ljchen/data/MDME/CHD-MDME/LiJunTi-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/CHD-MDME/LiJunTi-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/CHD-MDME/LiJunTi-MDME/hdbet_new_27001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/CHD-MDME/PengZiQing-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/CHD-MDME/PengZiQing-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/CHD-MDME/PengZiQing-MDME/hdbet_new_27001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/CHD-MDME/TangZiHan-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/CHD-MDME/TangZiHan-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/CHD-MDME/TangZiHan-MDME/hdbet_new_27001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/CHD-MDME/HeXinDuo-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/CHD-MDME/HeXinDuo-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/CHD-MDME/HeXinDuo-MDME/hdbet_new_28001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/CHD-MDME/SunYuXi-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/CHD-MDME/SunYuXi-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/CHD-MDME/SunYuXi-MDME/hdbet_new_28001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/CHD-MDME/GuoZiRui-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/CHD-MDME/GuoZiRui-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/CHD-MDME/GuoZiRui-MDME/hdbet_new_36001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/CHD-MDME/WangYaWen-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/CHD-MDME/WangYaWen-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/CHD-MDME/WangYaWen-MDME/hdbet_new_27001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/CHD_MDME/YanXiYao_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/YanXiYao_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/YanXiYao_MDME/hdbet_new_27001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/CHD_MDME/LiuHaoXin_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/LiuHaoXin_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/LiuHaoXin_MDME/hdbet_new_27001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/CHD_MDME/GuoHongHongZhiZi_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/GuoHongHongZhiZi_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/GuoHongHongZhiZi_MDME/hdbet_new_20001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/CHD_MDME/LiYuBo_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/LiYuBo_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/LiYuBo_MDME/hdbet_new_29001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/CHD_MDME/WangYiZe_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/WangYiZe_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/WangYiZe_MDME/hdbet_new_27001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/CHD_MDME/WangJinFengZhiZi_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/WangJinFengZhiZi_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/WangJinFengZhiZi_MDME/hdbet_new_27001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/CHD_MDME/MaXinRan_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/MaXinRan_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/MaXinRan_MDME/hdbet_new_33001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/HB-MDME/XuHanWen-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/HB-MDME/XuHanWen-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/HB-MDME/XuHanWen-MDME/hdbet_new_18001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/HB-MDME/ChenXianYi-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/HB-MDME/ChenXianYi-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/HB-MDME/ChenXianYi-MDME/hdbet_new_23001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/HB_MDME/ZhangJinCheng_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/HB_MDME/ZhangJinCheng_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/HB_MDME/ZhangJinCheng_MDME/hdbet_new_22001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/HB_MDME/ChenYiYi_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/HB_MDME/ChenYiYi_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/HB_MDME/ChenYiYi_MDME/hdbet_new_19001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/HB_MDME/ChenXianYi_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/HB_MDME/ChenXianYi_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/HB_MDME/ChenXianYi_MDME/hdbet_new_23001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/HB_MDME/ZanXueYuZhiZi_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/HB_MDME/ZanXueYuZhiZi_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/HB_MDME/ZanXueYuZhiZi_MDME/hdbet_new_22001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/HB_MDME/MaXiaoMeiZhiNv_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/HB_MDME/MaXiaoMeiZhiNv_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/HB_MDME/MaXiaoMeiZhiNv_MDME/hdbet_new_18001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/HB_MDME/PeiXinHao_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/HB_MDME/PeiXinHao_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/HB_MDME/PeiXinHao_MDME/hdbet_new_19001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/HB_MDME/ShiJinShuo_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/HB_MDME/ShiJinShuo_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/HB_MDME/ShiJinShuo_MDME/hdbet_new_31001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/HB_MDME/ZhaiYuDong_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/HB_MDME/ZhaiYuDong_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/HB_MDME/ZhaiYuDong_MDME/hdbet_new_22001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/CHD-MDME/CaiDanZhuoMa-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/CHD-MDME/CaiDanZhuoMa-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/CHD-MDME/CaiDanZhuoMa-MDME/hdbet_new_18001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/CHD-MDME/ZhangJingYi-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/CHD-MDME/ZhangJingYi-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/CHD-MDME/ZhangJingYi-MDME/hdbet_new_28001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/CHD_MDME/MaCunHuaZhiNv_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/MaCunHuaZhiNv_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/MaCunHuaZhiNv_MDME/hdbet_new_27001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/HB-MDME/ZhangYanJingZhiZi-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/HB-MDME/ZhangYanJingZhiZi-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/HB-MDME/ZhangYanJingZhiZi-MDME/hdbet_new_23001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/HB-MDME/LiXinRan-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/HB-MDME/LiXinRan-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/HB-MDME/LiXinRan-MDME/hdbet_new_18001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/HB_MDME/MaXingYue_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/HB_MDME/MaXingYue_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/HB_MDME/MaXingYue_MDME/hdbet_new_18001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/CHD-MDME/HanYuXin-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/CHD-MDME/HanYuXin-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/CHD-MDME/HanYuXin-MDME/hdbet_new_27001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/CHD-MDME/WangMuYan-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/CHD-MDME/WangMuYan-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/CHD-MDME/WangMuYan-MDME/hdbet_new_24001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/CHD_MDME/DanZengMiJiao_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/DanZengMiJiao_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/CHD_MDME/DanZengMiJiao_MDME/hdbet_new_28001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME/HB-MDME/WangXinYu-MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME/HB-MDME/WangXinYu-MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME/HB-MDME/WangXinYu-MDME/hdbet_new_23001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        },
+        {
+            "pdm": "/homes/ljchen/data/MDME_new/new/HB_MDME/LiYaQingZhiZi_MDME/hdbet_PD.nii.gz",
+            "t2m": "/homes/ljchen/data/MDME_new/new/HB_MDME/LiYaQingZhiZi_MDME/hdbet_T2.nii.gz",
+            "t1m": "/homes/ljchen/data/MDME_new/new/HB_MDME/LiYaQingZhiZi_MDME/hdbet_new_18001_SyMRI_tse_MDME_p2_merge_TXISE_T1.nii.gz"
+        }
+    ]
+}

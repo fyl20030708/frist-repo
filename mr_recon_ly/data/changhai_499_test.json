@@ -1,0 +1,4216 @@
+[
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/03035348/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/03035348/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/03035348/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/03084814/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/03084814/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/03084814/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/03126935/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/03126935/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/03126935/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/03204539/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/03204539/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/03204539/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04389582/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04389582/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04389582/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04496327/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04496327/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04496327/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04509039/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04509039/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04509039/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04637584/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04637584/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04637584/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04919800/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04919800/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/04919800/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05018449/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05018449/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05018449/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05074817/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05074817/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05074817/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05249689/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05249689/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05249689/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05249689-1/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05249689-1/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05249689-1/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05340896/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05340896/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05340896/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05353482/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05353482/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05353482/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05547776/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05547776/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05547776/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05612863/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05612863/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05612863/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05646842/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05646842/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05646842/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05659847/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05659847/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05659847/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05798726/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05798726/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05798726/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05923610/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05923610/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05923610/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05950336/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05950336/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/05950336/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06203281/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06203281/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06203281/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06225687/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06225687/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06225687/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06325665/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06325665/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06325665/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06329962/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06329962/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06329962/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06417991/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06417991/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06417991/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06437494/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06437494/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06437494/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06457620/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06457620/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06457620/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06475955/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06475955/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06475955/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06476148/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06476148/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06476148/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06533476/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06533476/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06533476/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06640138/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06640138/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06640138/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06657733/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06657733/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06657733/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06659964/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06659964/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06659964/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06659964-1/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06659964-1/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06659964-1/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06712549/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06712549/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06712549/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06716975/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06716975/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06716975/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06731815/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06731815/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06731815/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06735431/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06735431/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06735431/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06917396/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06917396/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/06917396/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07391451/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07391451/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07391451/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07429210/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07429210/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07429210/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07540983/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07540983/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07540983/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07674225/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07674225/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07674225/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07742690/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07742690/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/07742690/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08058413/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08058413/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08058413/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08118830/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08118830/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08118830/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08200439/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08200439/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08200439/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08279361/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08279361/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08279361/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08457142/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08457142/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08457142/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08498601/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08498601/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08498601/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08571347/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08571347/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08571347/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08625820/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08625820/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08625820/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08727725/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08727725/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08727725/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08933500/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08933500/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/08933500/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09493032/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09493032/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09493032/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09508681/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09508681/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09508681/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09527201/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09527201/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09527201/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09566259/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09566259/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09566259/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09658037/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09658037/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09658037/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09944343/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09944343/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/09944343/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10005947/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10005947/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10005947/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10011236/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10011236/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10011236/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10014080/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10014080/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10014080/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10014425/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10014425/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10014425/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10036223/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10036223/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10036223/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10048141/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10048141/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10048141/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10072238/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10072238/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10072238/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10119658/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10119658/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10119658/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10120916/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10120916/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10120916/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10139897/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10139897/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10139897/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10175457/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10175457/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10175457/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10180451/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10180451/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10180451/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10211710/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10211710/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10211710/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10250350/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10250350/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10250350/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10277910/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10277910/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10277910/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10278183/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10278183/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10278183/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10312908/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10312908/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10312908/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10420393/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10420393/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10420393/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10450840/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10450840/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10450840/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10489316/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10489316/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10489316/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10494783/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10494783/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10494783/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10573639/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10573639/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10573639/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10625917/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10625917/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10625917/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10649734/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10649734/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10649734/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10669942/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10669942/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10669942/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10689364/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10689364/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10689364/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10731025/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10731025/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10731025/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10832077/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10832077/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10832077/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10845921/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10845921/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10845921/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10952541/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10952541/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/10952541/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5001584369/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5001584369/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5001584369/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5002258815/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5002258815/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5002258815/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5002530596/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5002530596/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5002530596/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5003624551/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5003624551/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5003624551/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5004145169/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5004145169/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5004145169/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5004817726/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5004817726/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5004817726/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5004860748/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5004860748/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5004860748/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5005383439/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5005383439/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5005383439/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5005570679/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5005570679/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5005570679/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5005680947/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5005680947/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5005680947/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5006105178/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5006105178/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/5006105178/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6000329846/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6000329846/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6000329846/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6003824778/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6003824778/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6003824778/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6006463082/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6006463082/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6006463082/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6007634460/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6007634460/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6007634460/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6008804645/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6008804645/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6008804645/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6012176582/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6012176582/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6012176582/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6012346327/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6012346327/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6012346327/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6013267593/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6013267593/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6013267593/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6015974122/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6015974122/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6015974122/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6017809636/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6017809636/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6017809636/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6017819690/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6017819690/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6017819690/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6019475747/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6019475747/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6019475747/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6020198108/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6020198108/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6020198108/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6020447886/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6020447886/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6020447886/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6020509131/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6020509131/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6020509131/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6020900834/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6020900834/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6020900834/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6021031405/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6021031405/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6021031405/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6021093980/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6021093980/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6021093980/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6021227748/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6021227748/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6021227748/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6021379340/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6021379340/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6021379340/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6605280001/T2.nii.gz",
+        "te_t2w": 124.0,
+        "tr_t2w": 2800.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6605280001/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/6605280001/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/7100106761/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/7100106761/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/7100106761/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/7510300001/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/7510300001/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/7510300001/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A02816823/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A02816823/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A02816823/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A15052789/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A15052789/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A15052789/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5009D145/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5009D145/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5009D145/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5015246X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5015246X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5015246X/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A50429633/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A50429633/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A50429633/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5045EC15/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5045EC15/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5045EC15/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A50488AF7/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A50488AF7/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A50488AF7/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5048AB57/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5048AB57/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5048AB57/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5063846X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5063846X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/A5063846X/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/B5052C4C0/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/B5052C4C0/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/B5052C4C0/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/B50796B27/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/B50796B27/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/B50796B27/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/B508861F5/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/B508861F5/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/B508861F5/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/C08951836/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/C08951836/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/C08951836/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/D05782974/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/D05782974/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/D05782974/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/D06854669/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/D06854669/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/D06854669/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/D50314336/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/D50314336/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/D50314336/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/DZ10001718/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/DZ10001718/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/DZ10001718/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/DZ10004842/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/DZ10004842/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/DZ10004842/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/DZ10009013/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/DZ10009013/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/DZ10009013/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/DZ10021751/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/DZ10021751/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/DZ10021751/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/E02749332/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/E02749332/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/E02749332/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/E18453325/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/E18453325/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/E18453325/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/E5048A4D7/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/E5048A4D7/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/E5048A4D7/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/F50024798/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/F50024798/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/F50024798/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/F501566B0/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/F501566B0/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/F501566B0/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/F501571B1/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/F501571B1/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/F501571B1/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/F501DF967/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/F501DF967/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/F501DF967/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G07064265/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G07064265/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G07064265/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50010B86/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50010B86/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50010B86/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5006F3E2/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5006F3E2/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5006F3E2/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500A3B75/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500A3B75/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500A3B75/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500A9C00/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500A9C00/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500A9C00/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500B3BA5/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500B3BA5/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500B3BA5/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500BA15X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500BA15X/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500BA15X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500C1425/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500C1425/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500C1425/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500DC2CX/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500DC2CX/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500DC2CX/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500E2AD7/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500E2AD7/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500E2AD7/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500E72C1/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500E72C1/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G500E72C1/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5014E2D5/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5014E2D5/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5014E2D5/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50183534/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50183534/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50183534/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G501BC5D7/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G501BC5D7/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G501BC5D7/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G501EAF64/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G501EAF64/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G501EAF64/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50228966/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50228966/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50228966/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5024C028/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5024C028/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5024C028/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4101.9
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50286CB3/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50286CB3/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50286CB3/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G502AB685/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G502AB685/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G502AB685/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50329556/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 5000.0,
+        "ir_t2flair": 1802.2,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50329556/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50356407/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50356407/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50356407/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5035B013/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5035B013/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5035B013/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50389428/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50389428/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50389428/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5038BB1X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5038BB1X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5038BB1X/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50397508/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50397508/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50397508/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G503B16B9/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G503B16B9/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G503B16B9/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G503C2A10/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G503C2A10/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G503C2A10/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G503D0316/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G503D0316/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G503D0316/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G503D1626/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G503D1626/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G503D1626/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50459D62/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50459D62/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50459D62/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G504AA705/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G504AA705/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G504AA705/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5050CEB1/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5050CEB1/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5050CEB1/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5050D064/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5050D064/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G5050D064/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50558EF0/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50558EF0/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G50558EF0/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G505AE707/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G505AE707/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G505AE707/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G505F6A36/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G505F6A36/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/G505F6A36/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H01652282/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H01652282/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H01652282/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H03410164/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H03410164/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H03410164/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H05259701/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H05259701/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H05259701/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H06682835/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H06682835/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H06682835/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H06685833/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H06685833/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H06685833/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H13661709/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H13661709/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H13661709/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H503244C0/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H503244C0/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H503244C0/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H503FF4F6/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H503FF4F6/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H503FF4F6/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H50613FE1/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H50613FE1/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H50613FE1/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H5073F524/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H5073F524/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H5073F524/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H507B6355/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 5000.0,
+        "ir_t2flair": 1802.2,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/H507B6355/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J0372087X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J0372087X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J0372087X/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J05366886/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J05366886/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J05366886/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J06601884/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J06601884/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J06601884/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J07317789/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J07317789/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J07317789/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J0786853X/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J0786853X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J0786853X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J16164817/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J16164817/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J16164817/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J21476321/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J21476321/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J21476321/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J50156159/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J50156159/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J50156159/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J502B16F2/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J502B16F2/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J502B16F2/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J50351851/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J50351851/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J50351851/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J505469A9/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J505469A9/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J505469A9/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J5076B735/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J5076B735/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/J5076B735/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR10006530/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR10006530/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR10006530/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR10007313/T2.nii.gz",
+        "te_t2w": 124.0,
+        "tr_t2w": 2800.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR10007313/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR10007313/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR10016906/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR10016906/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR10016906/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR10026689/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR10026689/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR10026689/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1010729/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1010729/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1010729/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1012451/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1012451/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1012451/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1053667/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1053667/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1053667/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1066538/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1066538/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1066538/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1068420/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1068420/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1068420/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1074187/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1074187/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1074187/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1077398/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1077398/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1077398/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1082571/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1082571/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1082571/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1098851/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1098851/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1098851/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1106010/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1106010/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/JR1106010/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K0045100X/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K0045100X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K0045100X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K00596313/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K00596313/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K00596313/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K00695231/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K00695231/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K00695231/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K01390552/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K01390552/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K01390552/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K01458422/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K01458422/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K01458422/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K01962776/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K01962776/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K01962776/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K0253751X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K0253751X/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K0253751X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K02540102/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K02540102/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K02540102/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K02547793/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K02547793/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K02547793/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K03087178/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K03087178/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K03087178/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K03128654/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K03128654/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K03128654/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K03296703/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K03296703/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K03296703/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K03349027/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K03349027/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K03349027/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K05395705/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K05395705/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K05395705/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06413493/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06413493/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06413493/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K0648331X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K0648331X/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K0648331X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06657121/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06657121/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06657121/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06707301/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06707301/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06707301/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06771901/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06771901/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06771901/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06777772/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06777772/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06777772/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06810114/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06810114/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06810114/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06915258/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06915258/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K06915258/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K0712954X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K0712954X/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K0712954X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K07192522/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K07192522/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K07192522/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K07370026/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K07370026/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K07370026/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K07895543/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K07895543/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K07895543/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K07959789/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K07959789/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K07959789/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08001919/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08001919/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08001919/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08289326/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08289326/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08289326/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08410800/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08410800/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08410800/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08635786/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08635786/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08635786/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08655015/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08655015/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08655015/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08771681/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08771681/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08771681/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08791594/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08791594/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K08791594/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09323434/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09323434/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09323434/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09574268/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09574268/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09574268/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09665610/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09665610/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09665610/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09690402/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09690402/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09690402/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09697807/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09697807/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09697807/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09736191/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09736191/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09736191/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09757507/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09757507/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K09757507/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K11050842/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K11050842/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K11050842/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K17062799/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K17062799/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K17062799/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K17205681/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K17205681/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K17205681/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K17607517/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K17607517/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K17607517/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K17710768/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K17710768/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K17710768/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K18091401/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K18091401/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K18091401/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K19505901/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K19505901/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K19505901/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K19510815/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K19510815/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K19510815/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K19533072/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K19533072/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K19533072/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K22760225/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K22760225/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K22760225/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K22810624/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K22810624/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K22810624/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K23050014/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K23050014/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K23050014/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K23052837/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K23052837/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K23052837/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K23243924/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K23243924/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K23243924/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K23390190/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K23390190/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K23390190/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K2534493X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K2534493X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K2534493X/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K5010D019/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K5010D019/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/K5010D019/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/L0110885X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/L0110885X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/L0110885X/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/L02121749/T1Flair.nii.gz",
+        "te_t1flair": 2.25,
+        "tr_t1flair": 2200.0,
+        "ir_t1flair": 1100.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/L02121749/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 5000.0,
+        "ir_t2flair": 1802.2,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/L02121749/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M01226108/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M01226108/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M01226108/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M01253755/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M01253755/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M01253755/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M01751383/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M01751383/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M01751383/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M03305010/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M03305010/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M03305010/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M03305010-1/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M03305010-1/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M03305010-1/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M04186009/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M04186009/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M04186009/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M04208247/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M04208247/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M04208247/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M04799585/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M04799585/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M04799585/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05275847/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05275847/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05275847/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05608250/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05608250/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05608250/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05848262/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05848262/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05848262/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05930469/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05930469/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05930469/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05984053/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05984053/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M05984053/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M09143294/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M09143294/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M09143294/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M1024659X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M1024659X/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M1024659X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M11461355/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M11461355/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M11461355/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M13129591/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M13129591/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M13129591/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M13201522/T2.nii.gz",
+        "te_t2w": 123.648,
+        "tr_t2w": 7280.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M13201522/T1Flair.nii.gz",
+        "te_t1flair": 8.008,
+        "tr_t1flair": 2037.42,
+        "ir_t1flair": 868.751,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M13201522/T2Flair.nii.gz",
+        "te_t2flair": 99.12,
+        "tr_t2flair": 8000.0,
+        "ir_t2flair": 2342.43
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M13949952/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M13949952/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M13949952/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M1553104X/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M1553104X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M1553104X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M15568686/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M15568686/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M15568686/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M16257345/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M16257345/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M16257345/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M16258858/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M16258858/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M16258858/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M16638746/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M16638746/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M16638746/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M20299660/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M20299660/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M20299660/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50188179/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50188179/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50188179/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50890419/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50890419/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50890419/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50890419-1/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50890419-1/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50890419-1/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50BFB780/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50BFB780/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50BFB780/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50C7BB40/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50C7BB40/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50C7BB40/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50CE7AC7/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50CE7AC7/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50CE7AC7/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50E5DC00/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50E5DC00/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50E5DC00/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50E7B325/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50E7B325/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50E7B325/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50EBA8F2/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50EBA8F2/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50EBA8F2/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50F3DF77/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50F3DF77/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M50F3DF77/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M512CD5C3/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M512CD5C3/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M512CD5C3/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M513F17D9/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M513F17D9/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M513F17D9/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M515AB3C7/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M515AB3C7/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M515AB3C7/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M5166C159/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M5166C159/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M5166C159/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M51B1B831/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M51B1B831/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M51B1B831/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M51BF6797/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M51BF6797/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M51BF6797/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M51C03C06/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M51C03C06/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M51C03C06/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M51E6B196/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M51E6B196/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/M51E6B196/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/N01635048/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/N01635048/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/N01635048/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/N01831647/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/N01831647/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/N01831647/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/N14806459/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/N14806459/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/N14806459/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P04941352/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P04941352/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P04941352/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P09975180/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P09975180/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P09975180/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P09982831/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P09982831/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P09982831/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P11114179/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P11114179/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P11114179/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P11382878/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P11382878/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P11382878/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P13593652/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P13593652/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P13593652/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P15189493/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P15189493/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P15189493/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P21002453/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P21002453/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P21002453/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P23419359/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P23419359/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P23419359/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P23798272/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P23798272/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P23798272/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P24525735/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P24525735/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P24525735/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P24822756/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P24822756/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P24822756/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P25254359/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P25254359/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P25254359/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P27945495/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P27945495/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/P27945495/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/Q50021925/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/Q50021925/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/Q50021925/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG00002173/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG00002173/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG00002173/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG00032305/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG00032305/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG00032305/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12000612/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12000612/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12000612/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12009598/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12009598/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12009598/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12033162/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12033162/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12033162/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12065710/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12065710/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12065710/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12071647/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12071647/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12071647/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12091825/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12091825/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12091825/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12099462/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12099462/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12099462/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12103278/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12103278/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12103278/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12117982/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12117982/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12117982/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12134332/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12134332/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12134332/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12135752/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12135752/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12135752/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12149849/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12149849/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12149849/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12155421/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12155421/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12155421/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12157383/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New_New/QG12157383/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12157383/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12159552/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12159552/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12159552/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12162588/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12162588/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12162588/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12163369/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12163369/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12163369/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12163369-1/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12163369-1/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12163369-1/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12164416/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12164416/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12164416/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12165181/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12165181/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12165181/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12167493/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12167493/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12167493/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12174506/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12174506/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12174506/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12181316/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12181316/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12181316/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12181762/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12181762/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12181762/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12184277/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12184277/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12184277/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12185750/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12185750/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12185750/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12186921/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12186921/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12186921/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12187269/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12187269/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12187269/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12187399/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12187399/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12187399/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12191028/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12191028/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12191028/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12191655/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12191655/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12191655/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12192232/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12192232/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12192232/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12195842/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12195842/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12195842/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200286/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200286/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200286/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200480/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200480/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200480/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200482/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200482/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200482/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200616/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200616/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200616/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200931/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200931/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12200931/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12202226/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12202226/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12202226/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12202551/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12202551/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12202551/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12204418/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12204418/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12204418/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12204519/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12204519/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12204519/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12205518/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12205518/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12205518/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12207958/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12207958/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12207958/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12211332/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12211332/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12211332/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12211461/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12211461/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12211461/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12215405/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12215405/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12215405/T1Flair.nii.gz"
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12233247/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12233247/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12233247/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12234693/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12234693/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 5000.0,
+        "ir_t2flair": 1802.2
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12235843/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12235843/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12235843/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12236913/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12236913/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 5000.0,
+        "ir_t2flair": 1802.2
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12257250/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12257250/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12257250/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12275857/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12275857/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12275857/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12276769/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12276769/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12276769/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12277166/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12277166/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12277166/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12290182/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12290182/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12290182/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12298009/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 5000.0,
+        "ir_t2flair": 1802.2,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/QG12298009/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/S500572CX/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/S500572CX/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/S500572CX/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/T08681454/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/T08681454/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/T08681454/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V00760347/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V00760347/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V00760347/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V00950052/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V00950052/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V00950052/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V07619274/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V07619274/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V07619274/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V09678470/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V09678470/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V09678470/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V1058050X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V1058050X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V1058050X/T1Flair.nii.gz"
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V11330916/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V11330916/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V11330916/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V11336955/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V11336955/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V11336955/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V1585707X/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V1585707X/T1Flair.nii.gz",
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V1585707X/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V17776142/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V17776142/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V17776142/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V19257047/T1Flair.nii.gz",
+        "te_t1flair": 2.25,
+        "tr_t1flair": 2200.0,
+        "ir_t1flair": 1100.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V19257047/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 5000.0,
+        "ir_t2flair": 1802.2,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/V19257047/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0
+    },
+    {
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/WX0000158/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/WX0000158/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/WX0000158/T1Flair.nii.gz"
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/Y00079174/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/Y00079174/T1Flair.nii.gz",
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/Y00079174/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7
+    },
+    {
+        "t2w": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/Y01077787/T2.nii.gz",
+        "te_t2w": 99.0,
+        "tr_t2w": 4000.0,
+        "t2flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/Y01077787/T2Flair.nii.gz",
+        "te_t2flair": 85.0,
+        "tr_t2flair": 6000.0,
+        "ir_t2flair": 2027.7,
+        "t1flair": "/homes/dxli/Data/qBrain/BET/SIEMENS_New/Y01077787/T1Flair.nii.gz"
+    }
+]

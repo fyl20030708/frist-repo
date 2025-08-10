@@ -1,0 +1,15 @@
+Metadata-Version: 2.1
+Name: mrecon
+Version: 0.1
+Summary: A brief description of your project
+Home-page: https://github.com/ChenglongWang/mr_recon
+Author: Chenglong Wang
+Author-email: clwang@phy.ecnu.edu.cn
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+License-File: LICENSE

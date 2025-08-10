@@ -1,0 +1,15 @@
+{   "test" :[
+        {
+            "t1flair": "data/03035348/T1Flair.nii.gz",
+            "te_t1flair": 2.48,
+            "tr_t1flair": 200.0,
+            "t2w":"data/03035348/T1Flair.nii.gz" ,
+            "te_t2w": 99.0,
+            "tr_t2w": 4000.0,
+            "t2flair": "data/03035348/T2Flair.nii.gz",
+            "te_t2flair": 85.0,
+            "tr_t2flair": 6000.0,
+            "ir_t2flair": 2027.7
+        }
+    ]
+}

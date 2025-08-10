@@ -1,0 +1,11 @@
+[
+    {
+        "t1flair": "/homes/dxli/Data/qBrain/BET/ExternalValidation/Center3/QG12277985/T1Flair.nii.gz",
+        "te_t2w": 121.607,
+        "tr_t2w": 3999.99951171875,
+        "t2w": "/homes/dxli/Data/qBrain/BET/ExternalValidation/Center3/QG12277985/T2.nii.gz",
+        "te_t1flair": 20.0,
+        "tr_t1flair": 2000.0,
+        "ir_t1flair": 800.0
+    }
+]

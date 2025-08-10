@@ -1,0 +1,16 @@
+{   "train": [
+    {
+    
+    "pdm":"data/03035348/output/changhai_realreal/03035348_pdm.nii.gz",
+    "t1m":"data/03035348/output/changhai_realreal/03035348_t1m.nii.gz",
+    "t2m":"data/03035348/output/changhai_realreal/03035348_t2m.nii.gz"
+    }  
+    ],
+    "val": [
+    {
+    "pdm":"data/03035348/output/changhai_realreal/03035348_pdm.nii.gz",
+    "t1m":"data/03035348/output/changhai_realreal/03035348_t1m.nii.gz",
+    "t2m":"data/03035348/output/changhai_realreal/03035348_t2m.nii.gz"
+    }  
+    ]
+}
